@@ -11,6 +11,67 @@ soong_namespace {
 }
 
 cc_prebuilt_library_shared {
+    name: "libNubiaImageAlgorithm",
+    owner: "nubia",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm: {
+            srcs: [
+                "proprietary/vendor/lib/libNubiaImageAlgorithm.so",
+            ],
+            shared_libs: [
+                "libNubiaImageAlgorithmShim",
+                "libui_shim",
+                "liblog",
+                "libcutils",
+                "libEGL",
+                "libGLESv2",
+                "libui",
+                "libutils",
+                "libalSDE2",
+                "libalRnB",
+                "libalSPE",
+                "libalParseOTP",
+                "libz",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/lib64/libNubiaImageAlgorithm.so",
+            ],
+            shared_libs: [
+                "libNubiaImageAlgorithmShim",
+                "libui_shim",
+                "liblog",
+                "libcutils",
+                "libEGL",
+                "libGLESv2",
+                "libui",
+                "libutils",
+                "libalSDE2",
+                "libalRnB",
+                "libalSPE",
+                "libalParseOTP",
+                "libz",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "both",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
     name: "libalParseOTP",
     owner: "nubia",
     strip: {
@@ -1211,43 +1272,6 @@ cc_prebuilt_library_shared {
                 "libstdc++_vendor",
                 "libm",
                 "libc",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "32",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "libNubiaImageAlgorithm",
-    owner: "nubia",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm: {
-            srcs: [
-                "proprietary/vendor/lib/libNubiaImageAlgorithm.so",
-            ],
-            shared_libs: [
-                "libNubiaImageAlgorithmShim",
-                "libui_shim",
-                "liblog",
-                "libcutils",
-                "libEGL",
-                "libGLESv2",
-                "libui",
-                "libutils",
-                "libalSDE2",
-                "libalRnB",
-                "libalSPE",
-                "libalParseOTP",
-                "libz",
-                "libc++",
-                "libc",
-                "libm",
                 "libdl",
             ],
         },

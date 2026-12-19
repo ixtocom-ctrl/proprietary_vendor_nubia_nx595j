@@ -69,6 +69,7 @@ PRODUCT_COPY_FILES += \
     vendor/nubia/nx595j/proprietary/vendor/firmware/tas2555_uCDSP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/tas2555_uCDSP.bin
 
 PRODUCT_PACKAGES += \
+    libNubiaImageAlgorithm \
     libalParseOTP \
     libalRnB \
     libalSDE2 \
@@ -101,7 +102,6 @@ PRODUCT_PACKAGES += \
     libHAFIAFalSDE1 \
     libIAFalSDE1 \
     libIQ_Match_Lib \
-    libNubiaImageAlgorithm \
     libSonyIMX318PdafLibrary \
     libactuator_ak7371 \
     libactuator_ak7371_aux \
