@@ -79,7 +79,6 @@ PRODUCT_PACKAGES += \
     libarcsoft_beautyshot_video_algorithm \
     libarcsoft_dualcam_refocus \
     libarcsoft_night_shot \
-    libcdsprpc \
     libdualcameraddm \
     libmmcamera2_frame_algorithm \
     libmmcamera2_is \
