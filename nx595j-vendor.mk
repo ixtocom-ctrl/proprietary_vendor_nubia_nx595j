@@ -69,7 +69,6 @@ PRODUCT_COPY_FILES += \
     vendor/nubia/nx595j/proprietary/vendor/firmware/tas2555_uCDSP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/tas2555_uCDSP.bin
 
 PRODUCT_PACKAGES += \
-    libPrettyWaterMark \
     libalParseOTP \
     libalRnB \
     libalSDE2 \
@@ -95,9 +94,7 @@ PRODUCT_PACKAGES += \
     liboptizoom \
     libseemore \
     libts_detected_face_hal \
-    libts_detected_face_jni \
     libts_face_beautify_hal \
-    libts_face_beautify_jni \
     libubifocus \
     camera.msm8998 \
     libAltek_AF \
@@ -328,6 +325,7 @@ PRODUCT_PACKAGES += \
     libchromatix_ov5675_zsl_preview_3a \
     libchromatix_ov5675_zsl_video_3a \
     libflash_pmic \
+    libhal_dbg \
     libjpegdhw \
     libjpegdmahw \
     libjpegehw \
@@ -411,7 +409,6 @@ PRODUCT_PACKAGES += \
     libmmcamera_isp_sce40 \
     libmmcamera_isp_snr47 \
     libmmcamera_isp_sub_module \
-    libmmcamera_llvd \
     libmmcamera_nubiacustpro \
     libmmcamera_optizoom_lib \
     libmmcamera_ov5675_aux \
@@ -444,6 +441,7 @@ PRODUCT_PACKAGES += \
     libqomx_jpegenc_pipe \
     libremosaic_daemon \
     libtrueportrait \
+    libvideobokeh \
     fingerprint.goodix.msm8998 \
     gatekeeper.msm8998 \
     keystore.msm8998 \
@@ -451,21 +449,11 @@ PRODUCT_PACKAGES += \
     libAlgorithm \
     libAltek_Alignment \
     libArcsoftAlgorithm \
-    libBigAperture \
-    libBuffer \
     libDualCamera_Calibration \
     libIndependenceUtil \
-    libbuffer_manager \
-    libdngcreator \
     libgf_ca \
     libgf_hal \
     libgoodixfingerprintd_binder \
-    libhistutil \
-    libmorpho_panorama_gp \
-    libmulti_exposure \
-    libnubia_clone \
-    libnubia_delay_recorder \
-    libnubia_trajectory \
     libnubiajpeg \
     libpanoramahelper \
     libproductinfo
